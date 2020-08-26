@@ -20,12 +20,12 @@ No coding is necessary for authoring the slideshow. The slideshow is driven by d
 
 The project consists of two scripts:
 
-* `Clickable.cs` - Attached to art assets that must respond to clicks.  A collider is also required to detect the clicks.  The script passes the game object to it's parent `Panel` object
+* `Clickable.cs` - Attached to art assets that must respond to clicks.  A collider is also required to detect the clicks.  The script passes a reference to the game object to it's parent `Panel` object so it can decide whether or not to advance the script
 
 ![Clickable Screenshot](https://github.com/jimu/Ariadnav/blob/master/Media/ss_clickable.png?raw=true)
 * `Panel.cs` - Attached to a slide-show/lesson Object
 
-A Panel holds all the information for the slideshow in the `Steps` data member:
+A Panel GameObject holds all the information for the slideshow in the `Steps` data member:
 
 ![Panel Screenshot](https://github.com/jimu/Ariadnav/blob/master/Media/ss_panel1.png?raw=true)
 
