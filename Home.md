@@ -39,7 +39,11 @@ Each `Step` stores:
 3. English description of the step which will be displayed to the user if he clicks on the language toggle button
 4. Optional sound effect to be played when the user clicks the correct art object
 5. A list of art objects that should be visible during this step
-6. Important: The first art object in the list is the one that the user must click on to advance the script
+6. Important: The **first** art object in the list is the one that the user must click on to advance the script
+
+## Other Notes
+
+Only art assets that need to be either hidden or clicked on need to be included in the steps. All other art can just be dragged onto the scene (like backgrounds or the face graphic)
 
 # Links
 
@@ -47,7 +51,7 @@ Each `Step` stores:
 * [Project repository](https://github.com/jimu/Ariadnav)
 * [Documentation](https://github.com/jimu/Ariadnav/wiki)
 
-## Important Unity productivity tips related to working with lists in the inspector:
+# Important Unity productivity tips related to working with lists in the inspector:
 
 * You can **drag an art asset to the step title** to quickly append one or more art assets to the list
 ![Drag here](https://github.com/jimu/Ariadnav/blob/master/Media/ss_drag.png)
