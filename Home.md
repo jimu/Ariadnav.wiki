@@ -47,9 +47,9 @@ Each `Step` stores:
 * [Project repository](https://github.com/jimu/Ariadnav)
 * [Documentation](https://github.com/jimu/Ariadnav/wiki)
 
-# Important Unity productivity tips related to working with lists in the inspector:
+## Important Unity productivity tips related to working with lists in the inspector:
 
-* You can **drag an art asset to the step title** to quickly add one or more art assets to the list
+* You can **drag an art asset to the step title** to quickly append one or more art assets to the list
 ![Drag here](https://github.com/jimu/Ariadnav/blob/master/Media/ss_drag.png)
 * You can use the **right click context menu to clear an element from the middle of the list**
 ![Context menu](https://github.com/jimu/Ariadnav/blob/master/Media/ss_array_insert.png?raw=true)
