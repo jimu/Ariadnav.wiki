@@ -51,10 +51,10 @@ Each `Step` stores:
 
 * You can **drag an art asset to the step title** to quickly append one or more art assets to the list
 ![Drag here](https://github.com/jimu/Ariadnav/blob/master/Media/ss_drag.png)
-* You can use the **right click context menu to clear an element from the middle of the list**
+* You can use the **right click context menu "Delete Array Element" to clear an element from the middle of the list**
 ![Context menu](https://github.com/jimu/Ariadnav/blob/master/Media/ss_array_insert.png?raw=true)
-* Do this a a second time to completely remove it from the list
-* Use the insert context menu item to add an element anywhere in the list
+* Do this a second time to completely actually delete it from the list
+* Use the **Duplicate Array Element" to insert an element anywhere in the list
 * You can add multiple art assets by clicking the Lock Icon in the inspector so that the Panel object will remain as you shift/control click multiple art objects
     * click this lock
 ![Click Lock](https://github.com/jimu/Ariadnav/blob/master/Media/ss_lock1.png?raw=true)
