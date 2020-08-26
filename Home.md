@@ -39,7 +39,7 @@ Each `Step` stores:
 3. English description of the step which will be displayed to the user if he clicks on the language toggle button
 4. Optional sound effect to be played when the user clicks the correct art object
 5. A list of art objects that should be visible during this step
-6. Important: The **first** art object in the list is special.  By placing this art first, you are telling the framework that this is the thing the user must click on to advance the script.  For example, if you use must click on the TestTube GameObject, make sure it's the *first* GameObject in the list
+6. Important: The **first** art object in the list is special.  By placing this object first, you are telling the framework that this is the thing the student must click on to advance the script.  For example, if the user must click on the TestTube GameObject, make sure it's the *first* GameObject in the list
 
 ## Other Notes
 
