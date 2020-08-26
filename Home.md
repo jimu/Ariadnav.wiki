@@ -14,7 +14,7 @@ No coding is necessary for authoring the slideshow. The slideshow is driven by d
     - Art asset that user must click on
     - Optional sound effect
 - Button that toggles Spanish/English
-- Individual steps appear as the user clicks through the slideshow
+- Individual art is shown or hidden as the user clicks through the slideshow
 
 # Implementation Notes
 
