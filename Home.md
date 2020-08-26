@@ -4,6 +4,8 @@ This is a Unity framework for a simple slideshow that makes art-elements appear 
 
 No coding is necessary for authoring the slideshow. The slideshow is driven by dragging the art assets into the inspector.
 
+[Play Demo](https://www.jimu.net/Ariadnav/)
+
 # Features
 
 - Uses a data-driven script implemented in the Unity inspector
@@ -48,7 +50,7 @@ Each `Step` stores:
 
 # Links
 
-* [Demo](https://www.jimu.net/Ariadnav/)
+* [Play Demo](https://www.jimu.net/Ariadnav/)
 * [Project repository](https://github.com/jimu/Ariadnav)
 * [Documentation](https://github.com/jimu/Ariadnav/wiki) (this page)
 
