@@ -57,11 +57,11 @@ Each `Step` stores:
 * Use the **Duplicate Array Element" to insert an element anywhere in the list
 * You can add multiple art assets by clicking the **Lock Icon** in the inspector so that the Panel you are working on will *stick* as you shift/control click multiple art objects
 
-    * click this lock
+1. click this lock
 
 ![Click Lock](https://github.com/jimu/Ariadnav/blob/master/Media/ss_lock1.png?raw=true)
 
-    * now the inspector is "pinned" to Panel78 and you can select multiple art assets.  Then drag them all to the Step object to append them all at once. This can be *a lot* faster than adding them one at a time.
+2. now the inspector is "pinned" to Panel78 and you can select multiple art assets.  Then drag them all to the Step object to append them all at once. This can be *a lot* faster than adding them one at a time.
 
 ![select many art assets. now you can drag them to Panel78](https://github.com/jimu/Ariadnav/blob/master/Media/ss_lock2.png?raw=true)
 
