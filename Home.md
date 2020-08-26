@@ -49,7 +49,7 @@ Only art assets that need to be either hidden or clicked on need to be included 
 
 * [Demo](https://www.jimu.net/Ariadnav/)
 * [Project repository](https://github.com/jimu/Ariadnav)
-* [Documentation](https://github.com/jimu/Ariadnav/wiki)
+* [Documentation](https://github.com/jimu/Ariadnav/wiki) (this page)
 
 # Important Unity productivity tips related to working with lists in the inspector:
 
