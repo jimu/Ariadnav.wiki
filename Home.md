@@ -43,7 +43,8 @@ Each `Step` stores:
 
 ## Other Notes
 
-Only art assets that need to be either hidden or clicked on need to be included in the steps. All other art can just be dragged onto the scene (like backgrounds or the face graphic)
+* Only art assets that need to be either hidden or clicked on need to be included in the steps. All other art can just be dragged onto the scene (like backgrounds or the face graphic)
+* Save often
 
 # Links
 
